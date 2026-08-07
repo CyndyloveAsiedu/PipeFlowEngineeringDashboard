@@ -4,3 +4,13 @@ PipeFlow Engineering Dashboard is a Streamlit-based fluid flow calculator design
 
 Live App URL:
 (Add your Streamlit Cloud URL here after deployment)
+## Features
+
+- Interactive fluid and pipe inputs
+- Flow velocity calculation
+- Reynolds number and flow regime analysis
+- Darcy-Weisbach pressure drop calculation
+- Pressure drop visualization
+- Pandas results table
+- CSV results download
+- Input validation and error handling
