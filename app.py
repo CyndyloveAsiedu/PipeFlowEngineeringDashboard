@@ -17,8 +17,9 @@ Key Prompts Used:
 
 Manual Fixes and Verification:
 - Verified the engineering equations used for fluid flow calculations.
-- Tested the Streamlit application outputs.
+- Tested the Streamlit application outputs with different input values.
 - Corrected code indentation and input validation issues during development.
+- Verified that the results table, graph, and CSV download update correctly.
 """
 import streamlit as st
 
